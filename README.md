@@ -1,4 +1,4 @@
-# ayushbhokare02
+# ayushbhokre-png
 # Hi 👋, I'm Ayush Bhokare
 
 ### ENTC Engineering Student | Aspiring Software Developer | AI & ML Enthusiast
